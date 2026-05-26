@@ -1,0 +1,217 @@
+    1  ssh
+    2  
+    3  git confing --global user.name "liza"
+    4  git config --global user.name "liza"
+    5  git config --global user.email "zyxcser@gmail.com"
+    6  git config --global -l
+    7  git config --global user.name "Tiuleneva_Elizaveta"
+    8  git config --global -l
+    9  cd IT-CH/GIT/WORK/
+   10  mkdir git_intro
+   11  cd git_intro/
+   12  git init
+   13  ls -a
+   14  ls
+   15  git add intro.jpg
+   16  git status
+   17  git commit -m "added photo"
+   18  git branch -M main
+   19  git remote add origin git@github.com:lissamme/git_intro.git
+   20  git status
+   21  git push -u origin main
+   22  git pull origin main --allow-unrelated-histories
+   23  git push -u origin main
+   24  git clone 
+   25  Administrator@DESKTOP-38HG4LJ MINGW64 ~/GIT
+   26  git clone 
+   27  git clone git@github.com:lissamme/new-0421.git
+   28  cd new-0421/
+   29  ls -al
+   30  git push
+   31  git commit -m "first commit"
+   32  git branch -M main
+   33  echo "# first-file" >> README.md 
+   34  get add README.md 
+   35  git push
+   36  git commit -m "first commit"
+   37  git branch -M main
+   38  git remote add origin https://github.com/lissamme/new-0421.git
+   39  git clone git@github.com:lissamme/200226-wdm.git
+   40  ls -al
+   41  cd 200226-wdm/
+   42  ls -al
+   43  cd ..
+   44  mkdir Git-Test-200226-wdm
+   45  cd Git-Test-200226-wdm/
+   46  nanj song.txt
+   47  nano song.txt
+   48  ls -al
+   49  git init
+   50  cd ..
+   51  git init
+   52  cd ..
+   53  ls
+   54  git status
+   55  git add intro-2.jpg
+   56  git commit -m "added photo"
+   57  git push
+   58  ls -al
+   59  git status 
+   60  nano song.txt
+   61  ls -al
+   62  git add song.txt 
+   63  git status 
+   64  git commit -m "Add new file song.txt"
+   65  git log
+   66  git branch Test
+   67  git status 
+   68  git add README.md 
+   69  git commit -m "update README"
+   70  get push
+   71  git status 
+   72  
+   73  find /opt -type f -name "*txt"
+   74  find /opt -type f -name "*.txt"
+   75  git checkout -b new-br
+   76  git branch 
+   77  git push -u origin new-br
+   78  rm README.md 
+   79  git status
+   80  git add .
+   81  git commit -m "удалила readme"
+   82  git push 
+   83  nano .gitignore
+   84  ls
+   85  ls -al
+   86  > file.log
+   87  la -al
+   88  ls -al
+   89  git status 
+   90  git add 
+   91  git add .
+   92  git status 
+   93  git commit -m ".gitignor added"
+   94  git status 
+   95  mkdir git-branch
+   96  cd git-branch
+   97  git init
+   98  git remote add origin git@github.com:lissamme/git-branch.git
+   99  git checkout -b gitignore
+  100  nano .gitignore
+  101  git add .gitignore
+  102  git add .gitignore
+  103  git commit -m "add gitignore"
+  104  git push -u origin gitignore
+  105  cat .gitignore 
+  106  git sta
+  107  git status 
+  108  nano file
+  109  git status
+  110  git add file
+  111  git add file
+  112  git commit -m "change"
+  113  nano .gitignore 
+  114  git add .gitignore 
+  115  git commit --amend -m "change №2"
+  116  git log
+  117  git status
+  118  nano README.md 
+  119  git add README.md
+  120  git commit -m "commit"
+  121  nano README.md 
+  122  nano song.txt 
+  123  git add song.txt 
+  124  git add song.txt
+  125  git commit --amend -m "add file"
+  126  git sta
+  127  git status 
+  128  git log
+  129  git reset --soft HEAD~1
+  130  git commit --amend -m "add file"
+  131  git log
+  132  #!/bin/bash
+  133  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  134  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  135  #!/bin/bash
+  136  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  137  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  138  #!/bin/bash
+  139  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  140  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  141  #!/bin/bash
+  142  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  143  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  144  #!/bin/bash
+  145  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  146  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  147  #!/bin/bash
+  148  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  149  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  150  #!/bin/bash
+  151  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  152  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  153  #!/bin/bash
+  154  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  155  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  156  #!/bin/bash
+  157  DIRECTORY="/opt/200226-wdm/ElizavetaTiuleneva"
+  158  for file in "$DIRECTORY"/*.txt; do     if [ -f "$file" ]; then         chmod +rw "$file";         echo "Added read/write permission: $file";     fi; done
+  159  #!/bin/bash 
+  160  for i in {1..10}; do   echo -n "$i"; done 
+  161  #!/bin/bash 
+  162  for i in {1..10}; do   echo -n "$i"; done 
+  163  [200~
+  164  ssh ec2-user@linux.itcareerhub.de
+  165  ssh ec2-user@linux.itcareerhub.de:/opt/200226-wdm/ElizavetaTiuleneva/script.sh .
+  166  ssh ec2-user@linux.itcareerhub.de:/opt/200226-wdm/ElizavetaTiuleneva/script.sh C:/Users/Administrator/Desktop/linux
+  167  ec2-user@linux.itcareerhub.de:/opt/200226-wdm/ElizavetaTiuleneva/script.sh C:/Users/Administrator/Desktop/linux
+  168  ec2-user@linux.itcareerhub.de:/opt/200226-wdm/ElizavetaTiuleneva/script.sh .
+  169  scp ec2-user@linux.itcareerhub.de:/opt/200226-wdm/ElizavetaTiuleneva/script.sh .
+  170  #!/bin/bash 
+  171  for i in {1..10}; do   echo -n "$i"; done 
+  172  #!/bin/bash 
+  173  for i in {1..10}; do   echo -n "$i"; done 
+  174  #!/bin/bash 
+  175  for i in {1..10}; do   echo -n "$i"; done 
+  176  #!/bin/bash
+  177  DIRTEST=$1
+  178  find $DIRTEST -type f -name "*.sh" -exec chmod a+rw {} \;
+  179  #!/bin/bash
+  180  DIRTEST=$1
+  181  find $DIRTEST -type f -name "*.sh" -exec chmod a+rw {} \;
+  182  ssh ec2-user@linux.itcareerhub.de
+  183  scp ec2-user@linux.itcareerhub.de:/opt/200226-wdm/ElizavetaTiuleneva/permission_checker.sh C:/Users/Administrator/Desktop/linux
+  184  git clone git@github.com:lissamme/git_feature.git
+  185  git clone \git@github.com:lissamme/git_feature.git~
+  186  git clone git@github.com:lissamme/git_feature.git~
+  187  git clone git@github.com:lissamme/git_feature.git
+  188  cd git_feature/
+  189  nano .gitignore
+  190  git add .gitignore
+  191  ls -al
+  192  git add .gitignore
+  193  git commit -m "Add gitignore"
+  194  git push -u origin main
+  195  git checkout -b feature
+  196  nano README.md
+  197  nano .gitignore 
+  198  git add README.md .gitignore
+  199  git add README.md
+  200  git add .gitignore
+  201  git add .gitignore
+  202  git commit -m "update readme and gitignore
+
+git commit -m "update readme and gitignore
+  203  git commit -m "update readme and gitignore
+
+git commit -m "update readme and gitignore"
+git commit -m "update readme and gitignore
+  204  git commit -m "update readme and gitignore"
+  205  git commit -m "update readme and gitignore"
+  206  git push -u origin feature 
+  207  git commit --amend -m "update readme and gitignore ammend"
+  208  git push --force-with-lease origin feature
+  209  git checkout main
+  210  git pull origin main
+  211  git merge feature 
+  212  history > history.txt
